@@ -1,3 +1,7 @@
+# This page is a work in progress--please check back soon.
+
+-----
+
 Welcome to the Today Child Theme wiki! This documentation is intended for anyone adding content to a site with this theme activated, and for developers that maintain sites using it.
 
 **This documentation assumes a basic understanding of WordPress and how to create and manage content.**  If you're new to WordPress, please take the time to [familiarize yourself with the basics](https://codex.wordpress.org/WordPress_Lessons) until you're comfortable with using the admin interface.
