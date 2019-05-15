@@ -73,8 +73,9 @@ That's it! Now you're ready to start adding content.
 After [installing this theme](#installation-instructions), you should perform the following configuration steps:
 
 * [Download this theme's ACF config file](https://github.com/UCF/Today-Child-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.  **Do not import the UCF WordPress Theme's ACF config.**
+* If you haven't done so already, download and import ACF configs for the [Today Utilities](https://github.com/UCF/Today-Utilities/blob/master/dev/acf-export.json) and [UCF Source Taxonomy](https://github.com/UCF/UCF-Source-Taxonomy-Plugin/blob/master/dev/acf-export.json) plugins.
 * Create and set a static front page under Settings > Reading.
-* Under Appearance > Menus, create and assign a menu to the "Header Menu" display locations.
+* Under Appearance > Menus, create and assign a menu to the "Header Menu" display location.
 * If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
 * (Optional) Assign a subtitle to display next to the site logo in the Customizer (Appearance > Customize > Site Identity > Site Subtitle).
 * Upload a fallback image for post lists that display thumbnails (Settings > UCF Post List > Fallback Image).
