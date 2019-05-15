@@ -33,6 +33,7 @@ The plugins listed below are extended upon in this theme--this may include custo
 For more information on how these plugins are extended in this theme, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
 - UCF Social Plugin
+- Yoast SEO
 
 -----
 
