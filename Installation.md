@@ -1,7 +1,3 @@
-# This page is a work in progress--please check back soon.
-
------
-
 ## Navigation
 - [Installation requirements](#installation-requirements)
 - [Installation instructions](#installation-instructions)
@@ -11,21 +7,32 @@
 
 ## Installation requirements
 
-This theme is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+. {{Modify version numbers as needed!}}
+This theme is developed and tested against WordPress 4.9.9+ and PHP 5.4.x+.
 
 While this theme should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
 
 ### Required Plugins
 These plugins *must* be activated for the theme to function properly.
 
-{{Bulleted list of required plugins + links to readmes/documentation here}}
+- Advanced Custom Fields PRO
+- Advanced Custom Fields: Nav Menu Field
+- Advanced Custom Fields: Read Only Field
+- Athena GravityForms Plugin
+- Athena Shortcodes Plugin
+- Today Utilities
+- UCF Events
+- UCF Post List Shortcode
+- UCF Sources Taxonomy Plugin
+- UCF Spotlights
+- UCF Resource Search Plugin
+- UCF Weather Shortcode
 
 ### Supported Plugins
 The plugins listed below are extended upon in this theme--this may include custom layouts for feeds, style modifications, etc.  These plugins are not technically required on sites running this theme, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with this theme.
 
 For more information on how these plugins are extended in this theme, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+- UCF Social Plugin
 
 -----
 
@@ -65,9 +72,9 @@ That's it! Now you're ready to start adding content.
 
 After [installing this theme](#installation-instructions), you should perform the following configuration steps:
 
-* {{IF ACF IS REQUIRED:}} [Download this theme's ACF config file](https://github.com/UCF/Today-Child-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
-* {{IF A STATIC FRONT PAGE IS REQUIRED/EXPECTED:}} Create and set a static front page under Settings > Reading.
-* {{Include instructions on assigning header/footer menus here, as needed}}
-* {{IF THEME UTILIZES PREMIUM WEBFONTS:}}If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
-
-{{Add any additional bullet points as necessary}}
+* [Download this theme's ACF config file](https://github.com/UCF/Today-Child-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.  **Do not import the UCF WordPress Theme's ACF config.**
+* Create and set a static front page under Settings > Reading.
+* Under Appearance > Menus, create and assign a menu to the "Header Menu" display locations.
+* If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
+* (Optional) Assign a subtitle to display next to the site logo in the Customizer (Appearance > Customize > Site Identity > Site Subtitle).
+* Upload a fallback image for post lists that display thumbnails (Settings > UCF Post List > Fallback Image).
