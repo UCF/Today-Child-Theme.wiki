@@ -1,6 +1,6 @@
 Welcome to the Today Child Theme wiki! This documentation is intended for developers and content managers that work directly on the UCF Today website.
 
-**This documentation assumes a basic understanding of WordPress and how to create and manage content.**  If you're new to WordPress, please take the time to [familiarize yourself with the basics](https://codex.wordpress.org/WordPress_Lessons) until you're comfortable with using the admin interface.
+**This documentation assumes a basic understanding of WordPress and how to create and manage content.**  If you're new to WordPress, please take the time to [familiarize yourself with the basics](https://wordpress.org/support/article/wordpress-lessons/) until you're comfortable with using the admin interface.
 
 ## Navigation
 - [About this theme](#about-this-theme)
